@@ -1,0 +1,31 @@
+# User guide
+
+## Upload a file to your GitHub repository
+### Before you start
+You have already created a GitHub repository. You are signed into your GitHub account using a web browser. Prepare one local file on your computer.
+
+### Steps
+1. Navigate to the main page of your GitHub repository.
+2. Click the **Add file** button near the top right.
+3. Select **Upload files** from the drop‑down menu.
+4. Drag your local file into the browser window, or click to select files from your computer.
+5. Write a short commit message to describe this upload.
+6. Click the **Commit changes** button to finish.
+
+### Check the result
+Your filename appears in the repository file list. Click the file name, and you can view its content online.
+
+
+## Edit an existing file on GitHub web
+### Before you start
+You are logged into GitHub. Your repository already contains at least one file.
+
+### Steps
+1. On your repository main page, click the name of the file you want to modify.
+2. Click the pencil‑shaped **Edit this file** icon in the upper‑right area.
+3. Change or add text content inside the editing box.
+4. Enter a commit message to record your edit.
+5. Click **Commit changes** to save your modifications.
+
+### Check the result
+The page displays your updated file content. You can click the commit link to view the change history.

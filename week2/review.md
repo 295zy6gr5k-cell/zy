@@ -26,7 +26,7 @@ At step 3, I originally was unsure where the Private option sits on the screen. 
 
 ## Verification Note
 
-I followed the edited guide in a desktop browser. The workflow works, and the README appears on the private repository homepage.
+I checked the edited guide against the GitHub repository creation page. I still need to create a test repository or verify the final result on a live repository page.
 
 ## AI Disclosure
 
